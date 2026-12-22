@@ -1,8 +1,8 @@
 class Nirenne < Formula
   desc "Manage multiple AI coding agents in one tmux screen"
   homepage "https://github.com/jamesbang/nirenne"
-  url "https://github.com/jamesbang/nirenne/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "bcfccc6655a1613e777ca3631253a72c88b98de305d93945bdd1b548bdb2892f"
+  url "https://github.com/jamesbang/nirenne/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "8aec096a465f03156653f84879233622f33ac2f387f0f45cab676a143f3b3d46"
   license "MIT"
 
   depends_on "tmux"
